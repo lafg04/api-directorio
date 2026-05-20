@@ -11,3 +11,5 @@
 
 - **AllanGrc** | Estudiante | Nicaragua
 - **Andy Dávila** | Ingeniería | Nicaragua
+
+- **Alexander Aguilar** | Ingeniería | Nicaragua
