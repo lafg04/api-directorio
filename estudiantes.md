@@ -11,4 +11,4 @@
 
 - **AllanGrc** | Estudiante | Nicaragua
 - **Andy Dávila** | Ingeniería | Nicaragua
-- **BENITO QUINTANA * | Desarrolador | Nicaragua 
+- **BENITO QUINTANA * | Desarrolador | Nicaragua --> ya habia anexado el pais
