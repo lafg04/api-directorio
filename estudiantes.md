@@ -10,4 +10,5 @@
 - **Teacher Dev** | Arquitecto de Software | Nicaragua
 
 - **AllanGrc** | Estudiante | Nicaragua
+**Ramon Lopez** | Estudiante | Nicaragua
 - **Andy Dávila** | Ingeniería | Nicaragua
