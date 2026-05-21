@@ -11,3 +11,4 @@
 
 - **AllanGrc** | Estudiante | Nicaragua
 - **Andy Dávila** | Ingeniería | Nicaragua
+- **Diana Flores** | Estudiante | de Nicaragua 
